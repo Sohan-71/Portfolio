@@ -1,0 +1,27 @@
+.shiny-text {
+  position: relative;
+  display: inline-block;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  /* The background is clipped to the text, so it can only paint inside this
+     box. Tight heading leading makes that box shorter than the glyphs and
+     clips descenders (the tail of "y"), so pad the box out and pull the
+     layout back with negative margins. */
+  padding-block: 0.18em;
+  margin-block: -0.18em;
+}
+
+.shiny-text__glow {
+  position: absolute;
+  inset: 0;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  filter: blur(0.14em);
+  pointer-events: none;
+  user-select: none;
+}

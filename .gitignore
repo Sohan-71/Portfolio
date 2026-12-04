@@ -1,0 +1,40 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# next.js build output
+/.next/
+/out/
+/build
+
+# typescript
+*.tsbuildinfo
+
+# env files (secrets)
+.env
+.env*.local
+.env.production
+!.env.example
+
+# the old Vite version of the site and the unrelated freellmapi sub-project
+_archive-vite/
+freellmapi/
+
+# source art / working files that aren't served by the app
+/public/scene-src-patched.png
+/public/scene-night-src.png
+/mb-files/
+/*.mp4
+/*.pdf
+
+# local scratch files
+.tmp-*
+*.log
+
+# os / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json

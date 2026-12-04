@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" aria-hidden="true">
+  <rect width="256" height="256" rx="60" fill="#0866FF" />
+  <g stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.55">
+    <path d="M76 82 128 58l52 24-52 24zM76 82v52l52 24M180 82v52l-52 24M128 106v52M76 134l52 24 52-24M76 82l52 24 52-24" />
+  </g>
+  <g fill="#FFFFFF">
+    <circle cx="76" cy="82" r="11" />
+    <circle cx="128" cy="58" r="11" />
+    <circle cx="180" cy="82" r="11" />
+    <circle cx="76" cy="134" r="11" />
+    <circle cx="128" cy="106" r="11" />
+    <circle cx="180" cy="134" r="11" />
+    <circle cx="128" cy="158" r="11" />
+    <circle cx="128" cy="202" r="15" />
+  </g>
+  <circle cx="128" cy="202" r="27" fill="none" stroke="#FFFFFF" stroke-width="6" opacity="0.7" />
+</svg>
